@@ -38,13 +38,14 @@ Use curly quotation marks and apostrophes in prose. Preserve literal characters 
 
 ## Copy
 
-The full introduction is the basis for the description and headline. Each piece expresses the same positioning at a different length and should make sense to someone meeting Memos for the first time. In README headers and website heroes, pair the headline with the description. Use the full introduction when there is room to explain the experience. On social cards, the headline appears with the lockup.
+The full introduction is the basis for the description and headline. Each piece expresses the same positioning at a different length and should make sense to someone meeting Memos for the first time. In README headers and website heroes, pair the headline with the description. Use the full introduction when there is room to explain the experience. On social cards, the headline appears with the lockup. Where only a page title is shown, such as search results and browser tabs, use the search title.
 
 Used as written.
 
 | Piece | Purpose | Copy | Where |
 | --- | --- | --- | --- |
 | Headline | Identifies the category and core use at a glance; leaves product and ownership details to the description. | Simple note-taking for your everyday thoughts. | README header, usememos.com hero, social card |
+| Search title | Names the product, its category, and its use where only a title is shown. | Memos - Open-source, self-hosted notes for everyday thoughts | usememos.com home page title in search results and browser tabs |
 | Description | States what Memos is, how thoughts come together, and who controls the data and sharing. | Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share. | README header, usememos.com hero, repository descriptions, page metadata, store subtitles, compact product introductions |
 | Full introduction | Explains the experience naturally: everyday writing, a personal record, data ownership, and sharing. | Memos is an open-source, self-hosted note-taking app for your everyday thoughts. It’s a place to write what’s on your mind as you go about your day. A single sentence can be a whole memo, or you can take your time with a longer entry, using Markdown to give your words more structure.<br><br>These moments of writing gradually become a personal record. Each memo stays with the day you wrote it, bringing your thoughts together in a timeline you can look back through. Tags connect related thoughts across those days, making it easy to pick up a topic again or find something you remember writing.<br><br>That record lives on your own server, and your data stays yours. You choose what stays private, what to share with family and friends, and what to publish on the web. In shared spaces, you can write alongside others while each person keeps their own memos. | README, website, documentation introduction, store listings, Docker Hub, Helm, deploy templates |
 

@@ -60,7 +60,7 @@ Classify the change before choosing destinations:
 
 | Change | What to compare | What it can affect |
 | --- | --- | --- |
-| Copy | Headline, Description, and Full introduction cells; normalize Markdown paragraph breaks | Registered verbatim copy slots, metadata, About text, and preview text |
+| Copy | Headline, Search title, Description, and Full introduction cells; normalize Markdown paragraph breaks | Registered verbatim copy slots, metadata, About text, and preview text |
 | Positioning or voice | The first three sections; separate meaning from punctuation | Review registered derived messaging; preserve approved Copy unless it also changed |
 | Mark | Standard/small bird paths, viewBox, color behavior, and variant rules | Inline marks, downloaded marks, favicons, app icons, and avatars using that mark |
 | Lockup | Outlined lettering, bird placement, proportions, padding, and color behavior | Lockup components and downloads, headers, social cards, and screenshots embedding it |
